@@ -76,8 +76,8 @@ where total_sales > 100000;
 /*
 year     total_sales    previous_sale 
 2023      90000            na
-2024      115000           90000 
-2025      74000           115000 
+2024      115000           90000  -----> growth  
+2025      74000           115000  ------> desc ---> - 
 
 over () -------> window function  -----> rows agg use 
 lag()   ------> previous yr 
@@ -113,3 +113,8 @@ from sale_comparison;
 */
 -- hw : add one year  and give total sales  and calculate the growth rate. 
 
+/*
+yr     sales     pysales 
+2024   115000       na
+2025   74000      115000
+*/

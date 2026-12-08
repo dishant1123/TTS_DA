@@ -112,3 +112,6 @@ graph = df.corr(numeric_only=True)
 
 sns.heatmap(graph,annot=True,cmap="coolwarm")
 plt.show()
+
+#close to 1 → Strong positive relationship
+#close to -1 → Strong negative relationship

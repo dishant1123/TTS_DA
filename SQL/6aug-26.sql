@@ -69,7 +69,7 @@ select  first_name , salary , city
 from emp 
 where salary between  55000 and 70000;
 
- -- 7. IN  : print  emp name  who  work  IT and  HR
+-- 7. IN  : print  emp name  who  work  IT and  HR
  
 select first_name,salary ,department
 from emp 

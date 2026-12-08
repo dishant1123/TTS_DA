@@ -77,6 +77,10 @@ select id,name,salary from students_info;
 9. sort salary by desc to asc and  give the  rank  like 1,2,3,..... using window  function  . 
 10. delete the  id wise ,col wise ,name wise 
 
+same as employees table   
+
+use  scott; 
+
 /* 
 
 
