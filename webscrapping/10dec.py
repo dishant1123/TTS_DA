@@ -14,7 +14,6 @@ When we fetch a webpage using Requests, we receive HTML content.
 
 BeautifulSoup needs a parser to understand that HTML content.
 
-
 """
 
 url = "https://quotes.toscrape.com/"
@@ -35,4 +34,5 @@ for  i in quotes :
 #cvs file : 
 df = pd.DataFrame(data)
 df.to_csv("quotes.csv",index=False)
+
 
