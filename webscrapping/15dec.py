@@ -39,7 +39,7 @@ for link in links:
 
 # book to scrape  : 
 
-url = "https://books.toscrape.com"
+"""url = "https://books.toscrape.com"
 
 reponse = requests.get(url)
 soup = BeautifulSoup(reponse.text, "html.parser")
@@ -57,3 +57,4 @@ for i in books:
     books_list.append(name)
     price_list.append(price)
     
+"""
